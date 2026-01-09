@@ -1,0 +1,1 @@
+export { default } from "file:///Users/soureino/Documents/PROJETOS%20DEV%20/project_base/my-nuxt4-tailwind-supabase/node_modules/@nuxt/vite-builder/dist/runtime/client.manifest.mjs"

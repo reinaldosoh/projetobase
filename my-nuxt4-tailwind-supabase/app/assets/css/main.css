@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+/* ============================================
+   GLINT DESIGN SYSTEM - Tailwind CSS 4
+   ============================================ */
+
+@theme {
+  /* Colors - Dark Theme (default) */
+  --color-bg: var(--ds-bg);
+  --color-bg-elevated: var(--ds-bg-elevated);
+  --color-bg-elevated-soft: var(--ds-bg-elevated-soft);
+  --color-border-subtle: var(--ds-border-subtle);
+  --color-accent-primary: var(--ds-accent-primary);
+  --color-accent-secondary: var(--ds-accent-secondary);
+  --color-accent-info: var(--ds-accent-info);
+  --color-accent-warning: var(--ds-accent-warning);
+  --color-accent-danger: var(--ds-accent-danger);
+  --color-text-primary: var(--ds-text-primary);
+  --color-text-secondary: var(--ds-text-secondary);
+
+  /* Radius */
+  --radius-sm: var(--ds-radius-sm);
+  --radius-md: var(--ds-radius-md);
+  --radius-lg: var(--ds-radius-lg);
+  --radius-xl: var(--ds-radius-xl);
+
+  /* Shadows */
+  --shadow-soft: var(--ds-shadow-soft);
+
+  /* Font Family */
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ============================================
+   CSS Variables - Design System Tokens
+   ============================================ */
+
+:root {
+  /* Default values (Dark Theme) */
+  --ds-bg: #050509;
+  --ds-bg-elevated: #0e0f13;
+  --ds-bg-elevated-soft: #15161c;
+  --ds-border-subtle: #23242f;
+  --ds-accent-primary: #5c41a4;
+  --ds-accent-secondary: #22c55e;
+  --ds-accent-info: #3b82f6;
+  --ds-accent-warning: #eab308;
+  --ds-accent-danger: #ef4444;
+  --ds-text-primary: #f9fafb;
+  --ds-text-secondary: #9ca3af;
+
+  /* Radius */
+  --ds-radius-sm: 4px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 12px;
+  --ds-radius-xl: 16px;
+
+  /* Border Width */
+  --ds-border-thin: 1px;
+  --ds-border-base: 1.5px;
+  --ds-border-thick: 2px;
+
+  /* Shadows */
+  --ds-shadow-soft: 0 18px 45px rgba(0, 0, 0, 0.45);
+
+  /* Current theme */
+  --ds-current-theme: dark;
+}
+
+/* Dark Theme */
+:root[data-theme="dark"] {
+  --ds-bg: #050509;
+  --ds-bg-elevated: #0e0f13;
+  --ds-bg-elevated-soft: #15161c;
+  --ds-border-subtle: #23242f;
+  --ds-accent-primary: #5c41a4;
+  --ds-accent-secondary: #22c55e;
+  --ds-accent-info: #3b82f6;
+  --ds-accent-warning: #eab308;
+  --ds-accent-danger: #ef4444;
+  --ds-text-primary: #f9fafb;
+  --ds-text-secondary: #9ca3af;
+  --ds-current-theme: dark;
+}
+
+/* Light Theme */
+:root[data-theme="light"] {
+  --ds-bg: #f8fafc;
+  --ds-bg-elevated: #ffffff;
+  --ds-bg-elevated-soft: #f1f5f9;
+  --ds-border-subtle: #e2e8f0;
+  --ds-accent-primary: #ea580c;
+  --ds-accent-secondary: #16a34a;
+  --ds-accent-info: #2563eb;
+  --ds-accent-warning: #ca8a04;
+  --ds-accent-danger: #dc2626;
+  --ds-text-primary: #020617;
+  --ds-text-secondary: #64748b;
+  --ds-current-theme: light;
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--ds-bg);
+  color: var(--ds-text-primary);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+
+@layer utilities {
+  /* Border width utilities */
+  .border-thin {
+    border-width: var(--ds-border-thin);
+  }
+  .border-base {
+    border-width: var(--ds-border-base);
+  }
+  .border-thick {
+    border-width: var(--ds-border-thick);
+  }
+}
